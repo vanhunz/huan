@@ -1,0 +1,76 @@
+<mxfile host="Electron" version="24.7.8">
+  <diagram name="Xem tin tức">
+    <mxGraphModel dx="794" dy="511" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Swimlane: Tác giả -->
+        <mxCell id="ta" value="Tác giả" style="swimlane;" vertex="1" parent="1">
+          <mxGeometry x="30" y="80" width="380" height="800" as="geometry"/>
+        </mxCell>
+
+        <!-- Start -->
+        <mxCell id="start" value="" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#ff0000;" vertex="1" parent="ta">
+          <mxGeometry x="165" y="40" width="30" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- Step 1 -->
+        <mxCell id="s1" value="Mở trang chủ" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#ffffc0;strokeColor=#ff0000;" vertex="1" parent="ta">
+          <mxGeometry x="120" y="100" width="140" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Step 2 -->
+        <mxCell id="s2" value="Chọn danh mục tin tức" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#ffffc0;strokeColor=#ff0000;" vertex="1" parent="ta">
+          <mxGeometry x="120" y="190" width="160" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Step 3 -->
+        <mxCell id="s3" value="Chọn bài viết muốn xem" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#ffffc0;strokeColor=#ff0000;" vertex="1" parent="ta">
+          <mxGeometry x="120" y="280" width="160" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Step 4 -->
+        <mxCell id="s4" value="Đọc nội dung bài viết" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#ffffc0;strokeColor=#ff0000;" vertex="1" parent="ta">
+          <mxGeometry x="120" y="370" width="160" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Step 5 -->
+        <mxCell id="s5" value="Bình luận hoặc chia sẻ (nếu có)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#ffffc0;strokeColor=#ff0000;" vertex="1" parent="ta">
+          <mxGeometry x="120" y="460" width="200" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Hệ thống -->
+        <mxCell id="ht" value="Hệ thống" style="swimlane;" vertex="1" parent="1">
+          <mxGeometry x="410" y="80" width="410" height="800" as="geometry"/>
+        </mxCell>
+
+        <!-- System Step A -->
+        <mxCell id="a1" value="Hiển thị danh sách tin theo danh mục" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#ffffc0;strokeColor=#ff0000;" vertex="1" parent="ht">
+          <mxGeometry x="80" y="100" width="260" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- System Step B -->
+        <mxCell id="a2" value="Hiển thị chi tiết bài viết" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#ffffc0;strokeColor=#ff0000;" vertex="1" parent="ht">
+          <mxGeometry x="100" y="220" width="220" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- System Step C -->
+        <mxCell id="a3" value="Ghi nhận lượt xem hoặc bình luận" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#ffffc0;strokeColor=#ff0000;" vertex="1" parent="ht">
+          <mxGeometry x="100" y="340" width="240" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- End -->
+        <mxCell id="end" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;" vertex="1" parent="ht">
+          <mxGeometry x="170" y="460" width="30" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- Title -->
+        <mxCell id="title" value="&lt;span style='font-size:18px;'&gt;Xem tin tức&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;" vertex="1" parent="1">
+          <mxGeometry x="30" y="30" width="300" height="40" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
